@@ -1,4 +1,4 @@
 # Lista de pendientes del proyecto
 - Aprender Git
 - Crear mi cuenta de GitHub
-- Tarea a medias (borrador)
+- Tarea a medias (borrador)- Revisar documentación de GitHub
