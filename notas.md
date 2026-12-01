@@ -1,1 +1,1 @@
-# Notas de la práctica 3
+# Notas de Git y GitHub
