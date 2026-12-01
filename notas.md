@@ -1,1 +1,1 @@
-# Apuntes de la práctica 3
+# Apuntes de Git y GitHub - Práctica 3
