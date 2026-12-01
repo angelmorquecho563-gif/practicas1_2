@@ -1,1 +1,1 @@
-# Notas de la práctica 3
+# Apuntes de la práctica 3
