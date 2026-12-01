@@ -5,3 +5,4 @@
 - Revisar documentación de GitHub
 - Tarea mía 2
 - Tarea de la compañera 
+- Terminar práctica 3
